@@ -39,7 +39,6 @@ export async function login(req, res) {
         algorithm: 'HS256',
         issuer: 'arjun-portfolio',
         audience: 'arjun-portfolio-admin',
-        subject: adminId.trim(),
       }
     );
 
